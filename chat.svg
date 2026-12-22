@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="222" viewBox="0 0 560 222" fill="none">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji"; font-size: 17px; fill: #1f2328; }
+    .b { fill: #eceef1; }
+    .l { fill: #0969da; }
+    .d { fill: #8b949e; animation: blink 1s ease-in-out infinite; }
+    .d2 { animation-delay: 0.2s; }
+    .d3 { animation-delay: 0.4s; }
+    .t { opacity: 0; animation: typing 1.2s both; }
+    .m { animation: pop 0.25s ease-out both; }
+    .t0 { animation-delay: 0s; } .m0 { animation-delay: 1.3s; }
+    .t1 { animation-delay: 2s; } .m1 { animation-delay: 3.3s; }
+    .t2 { animation-delay: 4s; } .m2 { animation-delay: 5.3s; }
+    .t3 { animation-delay: 6s; } .m3 { animation-delay: 7.3s; }
+    @keyframes typing { 0%, 100% { opacity: 0; } 20%, 85% { opacity: 1; } }
+    @keyframes pop { from { opacity: 0; transform: translateY(6px); } }
+    @keyframes blink { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #e6edf3; }
+      .b { fill: #30363d; }
+      .l { fill: #4493f8; }
+    }
+  </style>
+  <g transform="translate(2 2)">
+    <g class="t t0">
+      <rect class="b" width="68" height="44" rx="22"/>
+      <circle class="d" cx="22" cy="22" r="4"/>
+      <circle class="d d2" cx="34" cy="22" r="4"/>
+      <circle class="d d3" cx="46" cy="22" r="4"/>
+    </g>
+    <g class="m m0">
+      <rect class="b" width="130.4" height="44" rx="20"/>
+      <text x="16.0" y="28" textLength="98.4">Hi, I'm Geon.</text>
+    </g>
+  </g>
+  <g transform="translate(2 52)">
+    <g class="t t1">
+      <rect class="b" width="68" height="44" rx="22"/>
+      <circle class="d" cx="22" cy="22" r="4"/>
+      <circle class="d d2" cx="34" cy="22" r="4"/>
+      <circle class="d d3" cx="46" cy="22" r="4"/>
+    </g>
+    <g class="m m1">
+      <rect class="b" width="447.9" height="68" rx="20"/>
+      <text x="16.0" y="28" textLength="415.9">I study at The Catholic University of Korea in Bucheon,</text>
+      <text x="16.0" y="52" textLength="344.8">where it's supposed to be 7° C and ⛅ today.</text>
+    </g>
+  </g>
+  <g transform="translate(2 126)">
+    <g class="t t2">
+      <rect class="b" width="68" height="44" rx="22"/>
+      <circle class="d" cx="22" cy="22" r="4"/>
+      <circle class="d d2" cx="34" cy="22" r="4"/>
+      <circle class="d d3" cx="46" cy="22" r="4"/>
+    </g>
+    <g class="m m2">
+      <rect class="b" width="341.9" height="44" rx="20"/>
+      <text x="16.0" y="28" textLength="309.9">Alongside my studies, I work at Quorate.</text>
+    </g>
+  </g>
+  <g transform="translate(2 176)">
+    <g class="t t3">
+      <rect class="b" width="68" height="44" rx="22"/>
+      <circle class="d" cx="22" cy="22" r="4"/>
+      <circle class="d d2" cx="34" cy="22" r="4"/>
+      <circle class="d d3" cx="46" cy="22" r="4"/>
+    </g>
+    <g class="m m3">
+      <rect class="b" width="415.0" height="44" rx="20"/>
+      <text x="16.0" y="28" textLength="383.0">Thanks for stopping by. Have a great Tuesday! 👋</text>
+    </g>
+  </g>
+</svg>
