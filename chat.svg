@@ -43,7 +43,7 @@
     <g class="m m1">
       <rect class="b" width="447.9" height="68" rx="20"/>
       <text x="16.0" y="28" textLength="415.9">I study at The Catholic University of Korea in Bucheon,</text>
-      <text x="16.0" y="52" textLength="344.8">where it's supposed to be 8° C and ⛅ today.</text>
+      <text x="16.0" y="52" textLength="344.8">where it's supposed to be 4° C and ☁️ today.</text>
     </g>
   </g>
   <g transform="translate(2 126)">
@@ -66,8 +66,8 @@
       <circle class="d d3" cx="46" cy="22" r="4"/>
     </g>
     <g class="m m3">
-      <rect class="b" width="440.2" height="44" rx="20"/>
-      <text x="16.0" y="28" textLength="408.2">Thanks for stopping by. Have a great Wednesday! 👋</text>
+      <rect class="b" width="421.3" height="44" rx="20"/>
+      <text x="16.0" y="28" textLength="389.3">Thanks for stopping by. Have a great Thursday! 👋</text>
     </g>
   </g>
 </svg>
